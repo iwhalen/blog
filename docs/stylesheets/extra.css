@@ -3,6 +3,10 @@
   --md-primary-bg-color--light: #1e2129;
 }
 
+.md-typeset {
+  font-size: 0.8rem;
+}
+
 /* Rule between post metadata and the integrated TOC. */
 .md-sidebar--post .md-nav--secondary {
   border-top: 0.05rem solid var(--md-default-fg-color--lightest);
@@ -42,6 +46,10 @@
   }
   .has-sidenotes .md-typeset .footnote {
     display: none;
+  }
+  .has-sidenotes .md-typeset a.footnote-ref {
+    pointer-events: none;
+    color: inherit;
   }
   .sidenote {
     position: absolute;
