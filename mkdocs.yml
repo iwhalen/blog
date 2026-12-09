@@ -33,12 +33,14 @@ theme:
   features:
     - content.code.copy
     - navigation.sections
+    - toc.integrate
   favicon: assets/run.svg
   logo: assets/run-header.svg
 
 markdown_extensions:
   - admonition
-  - footnotes
+  - footnotes:
+      USE_DEFINITION_ORDER: true
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.highlight:
@@ -75,6 +77,7 @@ extra:
 
 extra_javascript:
   - javascripts/mathjax.js
+  - javascript/sidenotes.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra_css:

@@ -2,3 +2,56 @@
   --md-primary-bg-color: #1e2129;
   --md-primary-bg-color--light: #1e2129;
 }
+
+/* Rule between post metadata and the integrated TOC. */
+.md-sidebar--post .md-nav--secondary {
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+  margin: 0.6rem 0.6rem 0;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+/* Undo blog sidebar's inline/wrapping layout for the integrated TOC. */
+.md-sidebar--post .md-nav--secondary .md-nav__list {
+  display: block;
+  padding: 0;
+}
+.md-sidebar--post .md-nav--secondary .md-nav__item {
+  display: block;
+  padding: 0 0.6rem;
+}
+.md-sidebar--post .md-nav--secondary .md-nav__link {
+  margin-top: 0.625em;
+}
+.md-sidebar--post .md-nav--secondary .md-nav {
+  margin-bottom: 0;
+}
+
+/* Sidenotes: footnotes in the right margin on wide screens. */
+.sidenotes {
+  display: none;
+}
+
+@media screen and (min-width: 76.25em) {
+  .has-sidenotes .md-content__inner {
+    position: relative;
+    margin-right: 15rem;
+  }
+  .has-sidenotes .sidenotes {
+    display: block;
+  }
+  .has-sidenotes .md-typeset .footnote {
+    display: none;
+  }
+  .sidenote {
+    position: absolute;
+    right: -14rem;
+    width: 12rem;
+    font-size: 0.65rem;
+    line-height: 1.4;
+    color: var(--md-default-fg-color--light);
+  }
+  .sidenote p {
+    margin: 0;
+  }
+}
