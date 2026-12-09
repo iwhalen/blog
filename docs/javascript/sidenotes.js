@@ -18,7 +18,7 @@ function layoutSidenotes() {
     note.className = "sidenote";
     note.innerHTML = fn.innerHTML;
     note.querySelectorAll(".footnote-backref").forEach((a) => a.remove());
-    note.insertAdjacentHTML("afterbegin", `<sup>${ref.textContent}</sup> `);
+    (note.querySelector("p") || note).insertAdjacentHTML("afterbegin", `<sup>${ref.textContent}</sup> `);
     box.appendChild(note);
     const top = Math.max(ref.getBoundingClientRect().top - top0, minTop);
     note.style.top = `${top}px`;
