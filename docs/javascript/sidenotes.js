@@ -24,6 +24,13 @@ function layoutSidenotes() {
     note.style.top = `${top}px`;
     minTop = top + note.offsetHeight + 12;
   });
+
+  // Sidenotes are absolutely positioned, so stretch the article to contain
+  // the last one; otherwise a long final note overruns the footer.
+  article.style.minHeight = "";
+  if (getComputedStyle(box).display !== "none" && minTop > article.offsetHeight) {
+    article.style.minHeight = `${minTop}px`;
+  }
 }
 
 window.addEventListener("load", layoutSidenotes);
