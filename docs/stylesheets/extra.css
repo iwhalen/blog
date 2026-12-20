@@ -7,6 +7,12 @@
   font-size: 0.8rem;
 }
 
+/* Hide author avatar in post lists and author profile on post pages. */
+.md-post__authors,
+.md-post--excerpt .md-post__authors {
+  display: none;
+}
+
 /* Rule between post metadata and the integrated TOC. */
 .md-sidebar--post .md-nav--secondary {
   border-top: 0.05rem solid var(--md-default-fg-color--lightest);
